@@ -1,0 +1,11 @@
+#  mad libs game
+adjective1=input('enter the an adjective')
+verb1=input('enter the verb (action)')
+adjective2=input('enter an adjective ')
+noun1=input('enter a name ')
+verb2=input('enter a verb (action)')
+print(f'you are the {adjective1} person in the world')
+print(f'you lost the most precious person because  {verb1}')
+print(f'you said {adjective2} to that person')
+print(f'but {noun1} didnt forgives you')
+print(f'but after you gave her {verb2} she eventually forgives you')
